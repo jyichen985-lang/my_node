@@ -1,0 +1,16 @@
+@"
+# 忽略 Maven 仓库和构建目录
+maven/
+**/target/
+
+# 忽略 Node.js 依赖
+node_modules/
+**/node_modules/
+dist/
+
+# 忽略系统和 IDE 文件
+.DS_Store
+.idea/
+.vscode/
+*.log
+"@ | Out-File -Encoding utf8 .gitignore
